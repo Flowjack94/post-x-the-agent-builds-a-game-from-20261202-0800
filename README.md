@@ -16,7 +16,7 @@ it for real and lit all 12 lanterns with 9 seconds to spare.
 
 - Open [`game.html`](game.html) in a browser and play: **SPACE / CLICK /
   TAP to jump**, dodge the crates, catch the lanterns.
-- Single self-contained file (1,049,413 bytes): night-market art, a
+- Single self-contained file (1,049,432 bytes): night-market art, a
   three-frame fox run cycle, lanterns and crates, all drawn in the build
   session and embedded — no network, no downloads at play time.
 - Seeded layout, tiny WebAudio bleeps, title / win / lose screens.
